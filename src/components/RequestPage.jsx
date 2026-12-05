@@ -9,8 +9,8 @@ const RequestPage = ({ onNavigate, onBack }) => {
       <Navbar onNavigate={onNavigate} />
       <section className="request-page-shell">
         <p className="request-page-kicker">Request a demo</p>
-        <h2>Get a single place where all the evidence already lives, updated and tagged to the control.</h2>
-        <DemoRequestForm initialMessage={'Hi,\n\nI would like to request a demo.\n\nThank you.'} />
+        {/* <h2>Get a single place where all the evidence already lives, updated and tagged to the control.</h2> */}
+        <DemoRequestForm initialMessage={'Hello,\n\nI would like to request a demo.\n\nThank you.'} />
         <p className="request-page-support">
           Questions? Contact us at <a href="mailto:support@pathwise.systems">support@pathwise.systems</a>.
         </p>
