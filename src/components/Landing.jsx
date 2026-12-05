@@ -16,31 +16,36 @@ const linkedInUrl = 'https://www.linkedin.com/company/pathwise-systems/home/?vie
 const Landing = () => {
   const [currentPage, setCurrentPage] = useState('home');
 
+  const navigate = (page) => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    setCurrentPage(page);
+  };
+
   if (currentPage === 'about') {
     return (
       <AboutPage
-        onNavigate={setCurrentPage}
-        onBack={() => setCurrentPage('home')}
-        onContact={() => setCurrentPage('contact')}
+        onNavigate={navigate}
+        onBack={() => navigate('home')}
+        onContact={() => navigate('contact')}
       />
     );
   }
 
   if (currentPage === 'contact') {
     return (
-      <ContactPage onNavigate={setCurrentPage} onBack={() => setCurrentPage('home')} />
+      <ContactPage onNavigate={navigate} onBack={() => navigate('home')} />
     );
   }
 
   if (currentPage === 'request') {
     return (
-      <RequestPage onNavigate={setCurrentPage} onBack={() => setCurrentPage('home')} />
+      <RequestPage onNavigate={navigate} onBack={() => navigate('home')} />
     );
   }
 
   return (
     <main className="reference-home">
-      <Navbar onNavigate={setCurrentPage} />
+      <Navbar onNavigate={navigate} />
 
       <section className="reference-section reference-hero">
         <p className="reference-label">ESSENTIAL EIGHT FOR AUSTRALIAN MSPS</p>
@@ -48,7 +53,7 @@ const Landing = () => {
           No more scrambling at renewal - evidence lives in one place, updated and tagged to the control.
         </h1>
         <p>Request demo to see how it works</p>
-        <Btn as="button" type="button" variant="primary" onClick={() => setCurrentPage('request')}>
+        <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
           Request demo
         </Btn>
       </section>
@@ -113,18 +118,9 @@ const Landing = () => {
               <img src={stepOne} alt="Patch applications control with approved evidence and upload details" />
             </div>
           </div>
-          <Btn as="button" type="button" variant="primary" onClick={() => setCurrentPage('request')}>
+          <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
             Request demo
           </Btn>
-        </div>
-      </section>
-
-       <section className="reference-section reference-which-means">
-        <h3>Which means</h3>
-        <div className="reference-which-means-arrows" aria-hidden="true">
-          <span />
-          <span />
-          <span />
         </div>
       </section>
 
@@ -158,7 +154,7 @@ const Landing = () => {
 
       <section className="reference-section reference-final-cta">
         <h2>Be the MSP who doesn't scramble</h2>
-        <Btn as="button" type="button" variant="primary" onClick={() => setCurrentPage('request')}>
+        <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
           Request demo
         </Btn>
       </section>

@@ -144,6 +144,7 @@
 .reference-hero {
   min-height: 850px;
   margin-top: 92px;
+  padding-top: 0;
 }
 
 .reference-hero::after {
@@ -183,51 +184,6 @@
 
 .reference-list-section ol li:last-child {
   border-bottom: 1px solid var(--nt-100);
-}
-
-.reference-which-means {
-  padding: 72px 0;
-}
-
-.reference-which-means-arrows {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  margin-top: 32px;
-}
-
-.reference-which-means-arrows span {
-  width: 48px;
-  height: 16px;
-  background-color: var(--sc-100);
-  mask: url('../assets/icons/keyboard_arrow_down.svg') center / 48px 48px no-repeat;
-  animation: reference-arrow-flash 1.8s infinite;
-}
-
-.reference-which-means-arrows span:nth-child(2) {
-  animation-delay: .3s;
-}
-
-.reference-which-means-arrows span:nth-child(3) {
-  animation-delay: .6s;
-}
-
-@keyframes reference-arrow-flash {
-  0%, 50%, 100% {
-    background-color: var(--sc-100);
-  }
-
-  25% {
-    background-color: var(--sc-500);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .reference-which-means-arrows span {
-    background-color: var(--sc-400);
-    animation: none;
-  }
 }
 
 .reference-change {
@@ -454,7 +410,7 @@
   .reference-hero {
     min-height: 0;
     margin-top: 0;
-    padding: 80px 0 70px;
+    padding: 0 0 70px;
   }
 
   .reference-hero::after {
@@ -551,10 +507,6 @@
 
   .reference-label {
     margin-bottom: 28px !important;
-  }
-
-  .reference-hero {
-    padding-top: 64px;
   }
 
   .reference-proof-copy > p:last-child {
