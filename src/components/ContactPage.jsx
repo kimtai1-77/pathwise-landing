@@ -10,7 +10,7 @@ const ContactPage = ({ onNavigate, onBack }) => {
       <Navbar onNavigate={onNavigate} />
       <section className="contact-page-content">
         <p className="contact-page-kicker">Contact us</p>
-        <h1>Let's talk.</h1>
+        {/*<h1>Let's talk.</h1>*/}
         <DemoRequestForm />
         <p className="contact-page-email">
           Alternatively, reach us at{' '}
