@@ -1,14 +1,14 @@
 import { useState } from 'react';
 import './Landing.css';
-import AboutPage from './AboutPage';
-import ContactPage from './ContactPage';
-import RequestPage from './RequestPage';
-import Navbar from './Navbar';
-import Btn from './Btn';
-import stepOne from '../assets/step-1.png';
-import stepTwo from '../assets/step-2.png';
-import stepThree from '../assets/step-3.png';
-import footerLogo from '../assets/Logos/logo_vertical-inverse.png';
+import AboutPage from '@/components/AboutPage';
+import ContactPage from '@/components/ContactPage';
+import RequestPage from '@/components/RequestPage';
+import Navbar from '@/components/Navbar';
+import Btn from '@/components/Btn';
+import stepOne from '@/assets/step-1.png';
+import stepTwo from '@/assets/step-2.png';
+import stepThree from '@/assets/step-3.png';
+import footerLogo from '@/assets/Logos/logo_vertical-inverse.png';
 import checkLogo from '@/assets/icons/check-in-shield-2.png';
 
 const linkedInUrl = 'https://www.linkedin.com/company/pathwise-systems/home/?viewAsMember=true';
@@ -48,9 +48,9 @@ const Landing = () => {
       <Navbar onNavigate={navigate} />
 
       <section className="reference-section reference-hero">
-        <p className="reference-label">ESSENTIAL EIGHT FOR AUSTRALIAN MSPS</p>
+        <p className="reference-label">ESSENTIAL EIGHT platform FOR AUSTRALIAN MSPS</p>
         <h1>
-          No more scrambling at renewal - evidence lives in one place, updated and tagged to the control.
+          No more 4-5 logins on policy renewal - evidence lives in one place, updated and tagged to the control.
         </h1>
         <p>Request demo to see how it works</p>
         <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
@@ -58,7 +58,7 @@ const Landing = () => {
         </Btn>
       </section>
 
-      <section className="reference-section benefits-section">
+      {/*<section className="reference-section benefits-section">
         <h2>What this means:</h2>
         <ul>
           <li className="benefits-section-check">
@@ -74,7 +74,7 @@ const Landing = () => {
              You can now deliver compliance as a recurring service
           </li>
         </ul>
-      </section>
+      </section>*/}
 
       <section className="reference-section reference-list-section">
         <h2>Logging in to 4-5 sources to collect evidence is not the problem. <br /><br />The problem is that:</h2>
