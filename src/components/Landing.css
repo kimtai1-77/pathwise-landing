@@ -118,7 +118,7 @@
   margin: 0;
   padding: 8px 20px;
   color: var(--nt-900);
-  font-size: clamp(1.3rem, (1rem + 2vw), 1.8rem);
+  font-size: clamp(1.2rem, (1rem + 2vw), 1.7rem);
   font-weight: 400;
   text-align: left;
 }
@@ -192,9 +192,9 @@
   padding-bottom: 112px;
 }
 
-.reference-change h2 {
+/*.reference-change h2 {
   font-size: clamp(2.5rem, 3vw, 3.5rem);
-}
+}*/
 
 .reference-change .reference-change-copy {
   margin-top: 32px;
@@ -210,7 +210,6 @@
 }
 
 .reference-change-details > * {
-  flex: 1 1 0;
   min-width: 0;
 }
 
@@ -220,6 +219,14 @@
   align-items: center;
   gap: 60px;
   max-width: 520px;
+}
+
+.reference-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 4.4rem;
 }
 
 .reference-step-number {
@@ -242,7 +249,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 44px;
+  gap: 28px;
   padding: 96px 0 112px;
   text-align: center;
 }
@@ -260,7 +267,6 @@
   line-height: 1.6;
 }
 
-.reference-proof-image,
 .reference-change-image {
   min-width: 0;
   margin: 0;
@@ -270,11 +276,10 @@
   box-shadow: 12px 12px 0 var(--p-100);
 }
 
-.reference-proof-image {
-  width: min(100%, 980px);
+.reference-change-image {
+  width: min(100%, 780px);
 }
 
-.reference-proof-image img,
 .reference-change-image img {
   display: block;
   width: 100%;
@@ -282,13 +287,26 @@
   border: 1px solid var(--nt-200);
 }
 
-.reference-proof-image figcaption {
-  padding: 11px 2px 0;
-  color: var(--nt-500);
-  font-size: 1.1rem;
-  font-weight: 700;
-  letter-spacing: .1em;
-  text-transform: uppercase;
+.reference-change-steps {
+  width: min(100%, 620px);
+}
+
+.reference-change-tracking {
+  width: clamp(100%, 90vw, 680px);
+  height: auto;
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--nt-100);
+  background: rgba(245, 240, 230, .72);
+  box-shadow: 12px 12px 0 var(--p-100);
+}
+
+.reference-change-tracking img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--nt-200);
 }
 
 .reference-quote {
@@ -479,8 +497,11 @@
     gap: 12px;
   }
 
-  .reference-proof-image,
   .reference-change-image {
+    box-shadow: 8px 8px 0 var(--p-100);
+  }
+
+  .reference-change-tracking {
     box-shadow: 8px 8px 0 var(--p-100);
   }
 
@@ -513,8 +534,12 @@
     font-size: 1.6rem;
   }
 
-  .reference-proof-image,
   .reference-change-image {
+    padding: 6px;
+    box-shadow: 5px 5px 0 var(--p-100);
+  }
+
+  .reference-change-tracking {
     padding: 6px;
     box-shadow: 5px 5px 0 var(--p-100);
   }

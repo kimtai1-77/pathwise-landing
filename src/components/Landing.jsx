@@ -5,9 +5,10 @@ import ContactPage from '@/components/ContactPage';
 import RequestPage from '@/components/RequestPage';
 import Navbar from '@/components/Navbar';
 import Btn from '@/components/Btn';
-import stepOne from '@/assets/step-1.png';
-import stepTwo from '@/assets/step-2.png';
-import stepThree from '@/assets/step-3.png';
+import metControlsImg from '@/assets/met-controls.png';
+import evidenceHistoryImg from '@/assets/evidence-history.png';
+import almostExpiringImg from '@/assets/almost-expiring.png';
+import metUnmetImg from '@/assets/met-unmet.png';
 import footerLogo from '@/assets/Logos/logo_vertical-inverse.png';
 import checkLogo from '@/assets/icons/check-in-shield-2.png';
 
@@ -50,7 +51,7 @@ const Landing = () => {
       <section className="reference-section reference-hero">
         <p className="reference-label">ESSENTIAL EIGHT platform FOR AUSTRALIAN MSPS</p>
         <h1>
-          No more 4-5 logins on policy renewal - evidence lives in one place, updated and tagged to the control.
+          No more hassle collecting evidence every renewal - it's all in one place, updated and tagged to the control.
         </h1>
         <p>Request demo to see how it works</p>
         <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
@@ -58,34 +59,34 @@ const Landing = () => {
         </Btn>
       </section>
 
-      {/*<section className="reference-section benefits-section">
+      <section className="reference-section benefits-section">
         <h2>What this means:</h2>
         <ul>
           <li className="benefits-section-check">
             <img src={checkLogo} alt="Check in shield icon" />
-            You don’t hunt - evidence lives in one place
+            You don’t scramble - evidence is available ahead of time
           </li>
           <li className="benefits-section-check">
             <img src={checkLogo} alt="Check in shield icon" />
-            You’re notified when evidence is about to expire
+            You’re notified when evidence is about to or has expired
           </li>
           <li className="benefits-section-check">
             <img src={checkLogo} alt="Check in shield icon" />
              You can now deliver compliance as a recurring service
           </li>
         </ul>
-      </section>*/}
+      </section>*
 
       <section className="reference-section reference-list-section">
-        <h2>Logging in to 4-5 sources to collect evidence is not the problem. <br /><br />The problem is that:</h2>
+        <h2>But logging into 4-5 places to fetch evidence is not the problem. <br /><br />The problem is that:</h2>
         <ol>
           <li>
             Renewal for the 10th client takes exactly as long as the 1st. The man-hours go up. The revenue doesn't.
           </li>
           <li>
-            The broker requires evidence, and a wrong answer can void your client's policy retroactively
+            The broker requires an evidence trail, where a single snapshot can lead to higher premiums.
           </li>
-          <li>A checklist item is not evidence. It’s an opinion - and it’s wrong in a week</li>
+          <li>Every year the build is done afresh, and previous efforts don't compound.</li>
         </ol>
       </section>
 
@@ -93,29 +94,29 @@ const Landing = () => {
         <div className="reference-change-content">
           <h2>How Pathwise Systems changes it all:</h2>
           <p className="reference-change-copy">
-            You produce a record that a broker or auditor would accept instantly because it shows:
+            You produce evidence that shows:
           </p>
           <div className="reference-change-details">
             <ul>
               <li className="benefits-section-check">
-                <img src={checkLogo} alt="" />
-                when it was uploaded
+                <img src={checkLogo} alt="check mark in a shield icon" />
+                When it was uploaded
               </li>
               <li className="benefits-section-check">
-                <img src={checkLogo} alt="" />
-                who approved it
+                <img src={checkLogo} alt="check mark in a shield icon" />
+                Who approved it
               </li>
               <li className="benefits-section-check">
-                <img src={checkLogo} alt="" />
-                what existed before it
+                <img src={checkLogo} alt="check mark in a shield icon" />
+                What existed before it (history)
               </li>
               <li className="benefits-section-check">
-                <img src={checkLogo} alt="" />
-                how it has changed over time
+                <img src={checkLogo} alt="check mark in a shield icon" />
+                How it changed over time (audit trail)
               </li>
             </ul>
             <div className="reference-change-image">
-              <img src={stepOne} alt="Patch applications control with approved evidence and upload details" />
+              <img src={metControlsImg} alt="Patch applications control with approved evidence and upload details" />
             </div>
           </div>
           <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
@@ -126,20 +127,29 @@ const Landing = () => {
 
       <section id="how-it-works" className="reference-proof" aria-label="A preview of Pathwise">
         <div className="reference-proof-copy">
-          <h2>You are able to track the human process, <br />not just the technical evidence.</h2>
+          <h2>You are able to track the human process, <br />not just the technical evidence</h2>
         </div>
         <div className="reference-change-steps" aria-label="Evidence records and history">
-          <span className="reference-step-number">1</span>
-          <div className="reference-change-image">
-            <img src={stepOne} alt="Patch applications control with approved evidence and upload details" />
+          <div className="reference-steps">
+            <span className="reference-step-number">1</span>
+            <h4>Audit trail ready for the auditor.</h4>
+            <div className="reference-change-tracking">
+              <img src={evidenceHistoryImg} alt="Evidence history showing upload and approval events" />
+            </div>
           </div>
-          <span className="reference-step-number">2</span>
-          <div className="reference-change-image">
-            <img src={stepTwo} alt="Multi-factor authentication controls with approved evidence" />
+          <div className="reference-steps">
+            <span className="reference-step-number">2</span>
+            <h4>You see what has expired, <br /> as well as what is about to.</h4>
+            <div className="reference-change-tracking">
+              <img src={almostExpiringImg} alt="Almost expiring evidence items" />
+            </div>
           </div>
-          <span className="reference-step-number">3</span>
-          <div className="reference-change-image">
-            <img src={stepThree} alt="Evidence history showing upload and approval events" />
+          <div className="reference-steps">
+            <span className="reference-step-number">3</span>
+            <h4>You see what is met and what's not.</h4>
+            <div className="reference-change-tracking">
+              <img src={metUnmetImg} alt="Met and unmet evidence items" />
+            </div>
           </div>
         </div>
       </section>
@@ -153,7 +163,7 @@ const Landing = () => {
       </section>
 
       <section className="reference-section reference-final-cta">
-        <h2>Be the MSP who doesn't scramble</h2>
+        <h2>Be the MSP who doesn't scramble at renewal</h2>
         <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
           Request demo
         </Btn>
