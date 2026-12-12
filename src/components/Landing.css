@@ -1,3 +1,4 @@
+
 .reference-home {
   min-height: 100vh;
   overflow: clip;
@@ -60,21 +61,19 @@
   max-width: 1030px;
   margin-top: 0;
   margin-bottom: 66px;
-  font-size: clamp(2.8rem, 4.5vw, 4.8rem);
+  font-size: clamp(2.8rem, 1.5rem + 4.5vw, 4.8rem);
   line-height: 1.08;
 }
 
 .reference-section.benefits-section {
   display: flex;
-  min-height: 690px;
-  padding: 128px 0;
+  min-height: auto;
   flex-direction: column;
   align-items: center;
   justify-content: center;
 }
 
 .reference-section.benefits-section h2 {
-  margin: 0 auto 20px;
   text-align: center;
 }
 
@@ -92,18 +91,8 @@
   text-align: left;
 }
 
-.reference-section h2,
-.reference-proof h2 {
-  margin-top: 0;
-  margin-bottom: 0;
-  font-size: clamp(2.5rem, 4vw, 4.3rem);
-  line-height: 1.1;
-}
-
 .reference-section p {
-  margin-top: 0;
-  margin-bottom: 24px;
-  font-size: 1.4rem;
+  margin: 0 0 2.4rem;
 }
 
 .benefits-section-check {
@@ -112,7 +101,7 @@
   width: 100%;
   max-width: 620px;
   flex-direction: row;
-  align-items: center;
+  align-items: flex-start;
   column-gap: 18px;
   min-height: 68px;
   margin: 0;
@@ -131,7 +120,6 @@
 
 .reference-label {
   color: var(--p-500);
-  font-size: 1.1rem !important;
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -143,7 +131,7 @@
 
 .reference-hero {
   min-height: 850px;
-  margin-top: 92px;
+  margin-top: clamp(4rem, 8vw, 7.2rem);
   padding-top: 0;
 }
 
@@ -192,10 +180,6 @@
   padding-bottom: 112px;
 }
 
-/*.reference-change h2 {
-  font-size: clamp(2.5rem, 3vw, 3.5rem);
-}*/
-
 .reference-change .reference-change-copy {
   margin-top: 32px;
   font-size: 1.8rem;
@@ -204,7 +188,7 @@
 .reference-change-details {
   display: flex;
   align-items: center;
-  gap: 64px;
+  gap: clamp(32px, 4vw, 64px);
   margin: 64px 0px 44px;
   padding: 0 44px;
 }
@@ -276,8 +260,9 @@
   box-shadow: 12px 12px 0 var(--p-100);
 }
 
-.reference-change-image {
-  width: min(100%, 780px);
+.reference-change-image, 
+.reference-change-tracking {
+  width: clamp(80%, 90vw, 680px);
 }
 
 .reference-change-image img {
@@ -292,7 +277,6 @@
 }
 
 .reference-change-tracking {
-  width: clamp(100%, 90vw, 680px);
   height: auto;
   min-width: 0;
   margin: 0;
@@ -320,17 +304,12 @@
   margin-top: 70px;
   margin-bottom: 0;
   font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(1.8rem, 2.7vw, 2.65rem);
   line-height: 1.25;
 }
 
 .reference-final-cta {
   min-height: 620px;
   padding-top: 120px;
-}
-
-.reference-final-cta button {
-  margin-top: 72px;
 }
 
 .reference-footer {
@@ -480,7 +459,6 @@
 
   .reference-change-details > * {
     flex: 0 1 auto;
-    width: 100%;
   }
 
   .reference-proof {

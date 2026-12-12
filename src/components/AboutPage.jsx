@@ -7,7 +7,7 @@ const AboutPage = ({ onNavigate, onBack }) => (
   <main className="inner-page">
     <Navbar onNavigate={onNavigate} />
     <section className="inner-page-shell">
-      <p className="inner-page-kicker">About Pathwise Systems</p>
+      <h5 className="inner-page-kicker">About Pathwise Systems</h5>
       <h2>
         MSPs shouldn't be chasing evidence from 5 sources. Neither should they pay 10k for a solution.
       </h2>

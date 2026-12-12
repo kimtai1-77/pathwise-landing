@@ -43,7 +43,7 @@
   border-radius: 3px;
   color: var(--nt-600);
   font: inherit;
-  font-size: 15px;
+  font-size: clamp(1.4rem, 1.3rem + 0.2vw, 1.85rem);
   font-weight: 600;
   text-decoration: none;
 }

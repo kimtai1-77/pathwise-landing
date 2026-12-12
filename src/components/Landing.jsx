@@ -49,11 +49,11 @@ const Landing = () => {
       <Navbar onNavigate={navigate} />
 
       <section className="reference-section reference-hero">
-        <p className="reference-label">ESSENTIAL EIGHT platform FOR AUSTRALIAN MSPS</p>
+        <h6 className="reference-label">ESSENTIAL EIGHT platform FOR AUSTRALIAN MSPS</h6>
         <h1>
           No more hassle collecting evidence every renewal - it's all in one place, updated and tagged to the control.
         </h1>
-        <p>Request demo to see how it works</p>
+        <h5>Request demo to see how it works</h5>
         <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
           Request demo
         </Btn>
@@ -64,15 +64,15 @@ const Landing = () => {
         <ul>
           <li className="benefits-section-check">
             <img src={checkLogo} alt="Check in shield icon" />
-            You don’t scramble - evidence is available ahead of time
+            <p>You don’t scramble - evidence is available ahead of time</p>
           </li>
           <li className="benefits-section-check">
             <img src={checkLogo} alt="Check in shield icon" />
-            You’re notified when evidence is about to or has expired
+            <p>You’re notified when evidence is about to or has expired</p>
           </li>
           <li className="benefits-section-check">
             <img src={checkLogo} alt="Check in shield icon" />
-             You can now deliver compliance as a recurring service
+             <p>You can now deliver compliance as a recurring service</p>
           </li>
         </ul>
       </section>*
@@ -81,38 +81,38 @@ const Landing = () => {
         <h2>But logging into 4-5 places to fetch evidence is not the problem. <br /><br />The problem is that:</h2>
         <ol>
           <li>
-            Renewal for the 10th client takes exactly as long as the 1st. The man-hours go up. The revenue doesn't.
+            <p>Renewal for the 10th client takes exactly as long as the 1st. The man-hours go up. The revenue doesn't.</p>
           </li>
           <li>
-            The broker requires an evidence trail, where a single snapshot can lead to higher premiums.
+            <p>The broker requires an evidence trail, where a single snapshot can lead to higher premiums.</p>
           </li>
-          <li>Every year the build is done afresh, and previous efforts don't compound.</li>
+          <li><p>Every year the build is done afresh, and previous efforts don't compound.</p></li>
         </ol>
       </section>
 
       <section className="reference-section reference-list-section reference-change">
         <div className="reference-change-content">
           <h2>How Pathwise Systems changes it all:</h2>
-          <p className="reference-change-copy">
-            You produce evidence that shows:
-          </p>
+          <div className="reference-change-copy">
+            <p>You produce evidence that shows:</p>
+          </div>
           <div className="reference-change-details">
             <ul>
               <li className="benefits-section-check">
                 <img src={checkLogo} alt="check mark in a shield icon" />
-                When it was uploaded
+                <p>When it was uploaded</p>
               </li>
               <li className="benefits-section-check">
                 <img src={checkLogo} alt="check mark in a shield icon" />
-                Who approved it
+                <p>Who approved it</p>
               </li>
               <li className="benefits-section-check">
                 <img src={checkLogo} alt="check mark in a shield icon" />
-                What existed before it (history)
+                <p>What existed before it (history)</p>
               </li>
               <li className="benefits-section-check">
                 <img src={checkLogo} alt="check mark in a shield icon" />
-                How it changed over time (audit trail)
+                <p>How it changed over time (audit trail)</p>
               </li>
             </ul>
             <div className="reference-change-image">
@@ -157,17 +157,21 @@ const Landing = () => {
       <section className="reference-section reference-quote">
         <h2>Because this should not be you:</h2>
         <blockquote>
-          “Last renewal we had a carrier come back three days before the deadline asking for backup
+          <h3>“Last renewal we had a carrier come back three days before the deadline asking for backup
           retention proof and we were the ones digging through two platforms at 9pm to piece it together.”
+          </h3>
         </blockquote>
-      </section>
-
-      <section className="reference-section reference-final-cta">
-        <h2>Be the MSP who doesn't scramble at renewal</h2>
         <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
           Request demo
         </Btn>
       </section>
+
+      {/*<section className="reference-section reference-final-cta">
+        <h2>Be the MSP who doesn't scramble at renewal</h2>
+        <Btn as="button" type="button" variant="primary" onClick={() => navigate('request')}>
+          Request demo
+        </Btn>
+      </section>*/}
 
       <footer className="reference-footer">
         <div className="reference-footer-main">

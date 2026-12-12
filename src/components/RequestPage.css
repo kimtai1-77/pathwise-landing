@@ -1,3 +1,4 @@
+
 .request-page {
 	min-height: 100vh;
 	padding: 0 0 9vh;
@@ -38,7 +39,6 @@
 
 .request-page-form label {
 	color: var(--nt-700);
-	font-size: 13px;
 	font-weight: 700;
 }
 
